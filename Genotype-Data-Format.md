@@ -20,7 +20,7 @@ This JSON file contains the paths to the files needed for analysis for this free
 {
   "savs": "savs/chr*.rehead.sav",
   "annovcfs": "savs/chr*.anno.vcf.gz",
-  "groups": "groups/*.grp",
+  "groups": "groups/nonsyn.grp",
   "pca_genotypes_path": "pcas/1pct.mergedthin.rehead.bed",
   "phenotypes": {
     "file": "pcas/1pct.proj.rehead.sscore",
